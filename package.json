@@ -13,9 +13,9 @@
     "test:int": "pnpm -r --workspace-concurrency=1 run test:int"
   },
   "devDependencies": {
-    "@types/node": "^26.0.0",
+    "@types/node": "^26.6.11",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1",
-    "oxlint": "^1.94.0"
+    "vitest": "^5.1.2",
+    "oxlint": "^1.95.0"
   }
 }
