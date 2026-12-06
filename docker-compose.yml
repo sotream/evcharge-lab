@@ -91,7 +91,7 @@ services:
 
   # Telemetry: separate instance so its WAL/IO and relaxed durability never touch OLTP (ADR 0008).
   postgres-telemetry:
-    image: timescale/timescaledb:2.32.1-pg18
+    image: timescale/timescaledb:2.32.2-pg18
     environment:
       POSTGRES_USER: evcharge
       POSTGRES_PASSWORD: evcharge
@@ -250,7 +250,7 @@ services:
 
   # Exporters (ADR 0014). Independent views of Kafka consumer lag, Postgres and Redis for dashboards and alerts.
   kafka-exporter:
-    image: danielqsj/kafka-exporter:v1.11.0
+    image: danielqsj/kafka-exporter:v1.12.0
     command: ["--kafka.server=kafka-1:9092", "--kafka.server=kafka-2:9092", "--kafka.server=kafka-3:9092"]
     mem_limit: 64m
     ports: ["${BIND:-127.0.0.1}:29308:9308"]
@@ -310,7 +310,7 @@ services:
 
   # ---------------------------------------------------------------- station edge
   station-lb:
-    image: haproxy:3.4.8-alpine
+    image: haproxy:3.5.0-alpine
     ports: ["${BIND:-127.0.0.1}:28080:8080", "${BIND:-127.0.0.1}:28443:8443", "${BIND:-127.0.0.1}:28099:8404"]
     volumes:
       - ./infra/haproxy/haproxy.cfg:/usr/local/etc/haproxy/haproxy.cfg:ro
