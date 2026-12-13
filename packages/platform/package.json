@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@evcharge/contracts": "workspace:*",
-    "@fastify/otel": "^1.0.2",
+    "@fastify/otel": "^1.0.3",
     "@nestjs/common": "^12.6.3",
     "@nestjs/core": "^12.6.3",
     "@nestjs/platform-fastify": "^12.6.3",
@@ -35,7 +35,7 @@
     "@opentelemetry/resources": "^3.1.2",
     "@opentelemetry/sdk-node": "^0.302.0",
     "@opentelemetry/semantic-conventions": "^1.45.0",
-    "@platformatic/kafka": "^2.20.0",
+    "@platformatic/kafka": "^2.21.0",
     "fastify": "^5.12.8",
     "ioredis": "^6.1.1",
     "pg": "^8.23.1",
@@ -48,7 +48,7 @@
   "devDependencies": {
     "@nestjs/testing": "^12.6.3",
     "@opentelemetry/context-async-hooks": "^3.1.2",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/pg": "^8.23.1",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
