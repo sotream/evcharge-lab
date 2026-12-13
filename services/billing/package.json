@@ -27,8 +27,8 @@
   },
   "devDependencies": {
     "@nestjs/testing": "^12.6.3",
-    "@platformatic/kafka": "^2.20.0",
-    "@types/node": "^26.6.11",
+    "@platformatic/kafka": "^2.21.0",
+    "@types/node": "^26.6.12",
     "@types/pg": "^8.23.1",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
