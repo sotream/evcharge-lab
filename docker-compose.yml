@@ -91,7 +91,7 @@ services:
 
   # Telemetry: separate instance so its WAL/IO and relaxed durability never touch OLTP (ADR 0008).
   postgres-telemetry:
-    image: timescale/timescaledb:2.32.2-pg18
+    image: timescale/timescaledb:2.32.3-pg18
     environment:
       POSTGRES_USER: evcharge
       POSTGRES_PASSWORD: evcharge
@@ -108,7 +108,7 @@ services:
       retries: 30
 
   redis:
-    image: redis:8.12.0-alpine
+    image: redis:8.12.1-alpine
     command: ["redis-server", "--appendonly", "yes", "--maxmemory-policy", "noeviction"]
     ports: ["${BIND:-127.0.0.1}:26379:6379"]
     healthcheck:
@@ -298,7 +298,7 @@ services:
       redis: { condition: service_healthy }
 
   grafana:
-    image: grafana/grafana:13.3.2
+    image: grafana/grafana:13.4.0
     environment:
       GF_AUTH_ANONYMOUS_ENABLED: "true"
       GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
