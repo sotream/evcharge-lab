@@ -108,7 +108,7 @@ services:
       retries: 30
 
   redis:
-    image: redis:8.12.1-alpine
+    image: redis:8.12.2-alpine
     command: ["redis-server", "--appendonly", "yes", "--maxmemory-policy", "noeviction"]
     ports: ["${BIND:-127.0.0.1}:26379:6379"]
     healthcheck:
@@ -232,7 +232,7 @@ services:
     ports: ["${BIND:-127.0.0.1}:26686:16686", "${BIND:-127.0.0.1}:24318:4318"]
 
   prometheus:
-    image: prom/prometheus:v3.16.0
+    image: prom/prometheus:v3.17.0
     command: ["--config.file=/etc/prometheus/prometheus.yml", "--storage.tsdb.retention.time=2d", "--web.enable-lifecycle"]
     ports: ["${BIND:-127.0.0.1}:29090:9090"]
     volumes:
@@ -289,7 +289,7 @@ services:
       postgres-telemetry: { condition: service_healthy }
 
   redis-exporter:
-    image: oliver006/redis_exporter:v1.99.0
+    image: oliver006/redis_exporter:v1.100.0
     environment:
       REDIS_ADDR: redis://redis:6379
     mem_limit: 64m
