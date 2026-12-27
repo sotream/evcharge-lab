@@ -16,9 +16,9 @@
   "dependencies": {
     "@evcharge/contracts": "workspace:*",
     "@evcharge/platform": "workspace:*",
-    "@nestjs/common": "^12.7.2",
-    "@nestjs/core": "^12.7.2",
-    "@nestjs/platform-fastify": "^12.7.2",
+    "@nestjs/common": "^12.7.6",
+    "@nestjs/core": "^12.7.6",
+    "@nestjs/platform-fastify": "^12.7.6",
     "fastify": "^5.12.10",
     "ioredis": "^6.2.0",
     "pg": "^8.23.1",
@@ -29,7 +29,7 @@
   "devDependencies": {
     "@types/node": "^26.6.12",
     "@types/pg": "^8.23.1",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   }
 }

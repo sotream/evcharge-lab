@@ -16,9 +16,9 @@
   "dependencies": {
     "@evcharge/contracts": "workspace:*",
     "@evcharge/platform": "workspace:*",
-    "@nestjs/common": "^12.7.2",
-    "@nestjs/core": "^12.7.2",
-    "@nestjs/platform-fastify": "^12.7.2",
+    "@nestjs/common": "^12.7.6",
+    "@nestjs/core": "^12.7.6",
+    "@nestjs/platform-fastify": "^12.7.6",
     "fastify": "^5.12.10",
     "pg": "^8.23.1",
     "reflect-metadata": "^0.2.2",
@@ -26,11 +26,11 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@nestjs/testing": "^12.7.2",
-    "@platformatic/kafka": "^2.22.0",
+    "@nestjs/testing": "^12.7.6",
+    "@platformatic/kafka": "^2.24.0",
     "@types/node": "^26.6.12",
     "@types/pg": "^8.23.1",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   }
 }
